@@ -3552,46 +3552,7 @@ proxies:
   client-fingerprint: ios
   tls: true
   servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-- name: '🇷🇺 Kochedykov Egor Aleksandrovich — #8 #269'
-  type: vless
-  server: 185.229.9.16
-  port: 443
-  uuid: b4e5576b-0241-47b2-9c88-416c78ee996a
-  udp: true
-  client-fingerprint: safari
-  tls: true
-  servername: kofezerno.ru
-  reality-opts:
-    public-key: G1goXo2QL5VhmJJcMHOQpMGBE4a01MU67U8rPTFYpwI
-    short-id: b2c492c6df10ef8e
-  flow: xtls-rprx-vision
-- name: '🇩🇪 Germany — #26 #270'
-  type: vless
-  server: 185.86.145.64
-  port: 21311
-  uuid: 274e48ce-4f18-4f57-b3d6-98d37c282425
-  udp: true
-  client-fingerprint: firefox
-  tls: true
-  servername: passport.yandex.ru
-  reality-opts:
-    public-key: HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw
-    short-id: bd989ea279a85b8f
-  flow: xtls-rprx-vision
-- name: '🇳🇱 The Netherlands — #49 #271'
-  type: vless
-  server: 188.225.84.213
-  port: 443
-  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
-  udp: true
-  client-fingerprint: safari
-  tls: true
-  servername: 5post-gate.x5.ru
-  reality-opts:
-    public-key: gXCfP13vkFzfDigimQF9xmZWKFDXuJCyAZaBYbhyvT0
-    short-id: 7ff3898f
-  flow: xtls-rprx-vision
-- name: 't.me/freekesha21 - 1 🇷🇺 #272'
+- name: 't.me/freekesha21 - 1 🇷🇺 #269'
   type: vless
   server: saas.sin.fan
   port: 443
@@ -3605,7 +3566,7 @@ proxies:
     path: /fdip=sstp://vpn:vpn@vpn748359672.opengw.net:1458?ed=2560
     headers:
       Host: snip.edgeoneai.cc.cd
-- name: 't.me/freekesha21 - 6 🇷🇺 #273'
+- name: 't.me/freekesha21 - 6 🇷🇺 #270'
   type: vless
   server: 188.114.98.0
   port: 443
@@ -3619,7 +3580,7 @@ proxies:
     path: /?TELEGRAM-TOOTFFARANGI
     headers:
       Host: snip.edgeoneai.cc.cd
-- name: 't.me/freekesha21 - 7 🇷🇺 #274'
+- name: 't.me/freekesha21 - 7 🇷🇺 #271'
   type: vless
   server: yoy-api.bachidze.com
   port: 443
@@ -3632,7 +3593,7 @@ proxies:
     public-key: ZJlfiMh4ebjrTl2_kwAk_zXMAaCiwNS7yMd5XzlUgmI
     short-id: ''
   flow: xtls-rprx-vision
-- name: 't.me/freekesha21 - 9 🇷🇺 #275'
+- name: 't.me/freekesha21 - 9 🇷🇺 #272'
   type: vless
   server: 188.114.98.0
   port: 443
@@ -3646,7 +3607,7 @@ proxies:
     path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: snip.edgeoneai.cc.cd
-- name: 't.me/freekesha21 - 11 🇷🇺 #276'
+- name: 't.me/freekesha21 - 11 🇷🇺 #273'
   type: vless
   server: 185.126.93.225
   port: 443
@@ -3655,7 +3616,7 @@ proxies:
   client-fingerprint: random
   tls: true
   servername: tg1.cdnphotos.org
-- name: 't.me/freekesha21 - 12 🇷🇺 #277'
+- name: 't.me/freekesha21 - 12 🇷🇺 #274'
   type: vless
   server: 162.159.135.234
   port: 443
@@ -3669,7 +3630,7 @@ proxies:
     path: /
     headers:
       Host: snip.edgeoneai.cc.cd
-- name: 't.me/freekesha21 - 20 🇷🇺 #278'
+- name: 't.me/freekesha21 - 20 🇷🇺 #275'
   type: vless
   server: yoy-api.bachidze.com
   port: 443
@@ -3682,7 +3643,7 @@ proxies:
     public-key: ZJlfiMh4ebjrTl2_kwAk_zXMAaCiwNS7yMd5XzlUgmI
     short-id: ''
   flow: xtls-rprx-vision
-- name: 't.me/freekesha21 - 40 🇷🇺 #279'
+- name: 't.me/freekesha21 - 40 🇷🇺 #276'
   type: vless
   server: 188.114.98.0
   port: 443
@@ -3696,7 +3657,7 @@ proxies:
     path: /?TELEGRAM-TOOTFFARANGI
     headers:
       Host: snip.edgeoneai.cc.cd
-- name: 't.me/freekesha21 - 45 🇷🇺 #280'
+- name: 't.me/freekesha21 - 45 🇷🇺 #277'
   type: vless
   server: randomquaint.net
   port: 2053
@@ -3705,6 +3666,38 @@ proxies:
   client-fingerprint: chrome
   tls: true
   servername: randomquaint.net
+- name: 't.me/freekesha21 - 46 🇷🇺 #278'
+  type: vless
+  server: 188.114.97.6
+  port: 443
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+  udp: true
+  client-fingerprint: chrome
+  tls: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /?Telegram---@MTMVPN---@MTMVPN---@MTMVPN---@MTMVPN
+    headers:
+      Host: snip.edgeoneai.cc.cd
+- name: 't.me/freekesha21 - 58 🇷🇺 #279'
+  type: vless
+  server: 78.159.246.85
+  port: 2053
+  uuid: 2c634977-584e-4e1f-b501-1b70c77a6743
+  udp: true
+  client-fingerprint: firefox
+  tls: true
+  servername: fitindoor.net
+- name: 't.me/freekesha21 - 62 🇷🇺 #280'
+  type: vless
+  server: 78.159.246.85
+  port: 2053
+  uuid: 95a608b6-bff1-4e10-bb61-0a39f221bb7d
+  udp: true
+  client-fingerprint: firefox
+  tls: true
+  servername: fitindoor.net
 proxy-groups:
 - name: 🚀 VIP-Auto-Select
   type: url-test
@@ -4001,18 +3994,18 @@ proxy-groups:
   - 'Бесплатный VPN tg:VLESSFORU 🇮🇱 t.me/rjsxrd #266'
   - 'Бесплатный VPN tg:VLESSFORU 🇩🇪 t.me/rjsxrd #267'
   - '🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd #268'
-  - '🇷🇺 Kochedykov Egor Aleksandrovich — #8 #269'
-  - '🇩🇪 Germany — #26 #270'
-  - '🇳🇱 The Netherlands — #49 #271'
-  - 't.me/freekesha21 - 1 🇷🇺 #272'
-  - 't.me/freekesha21 - 6 🇷🇺 #273'
-  - 't.me/freekesha21 - 7 🇷🇺 #274'
-  - 't.me/freekesha21 - 9 🇷🇺 #275'
-  - 't.me/freekesha21 - 11 🇷🇺 #276'
-  - 't.me/freekesha21 - 12 🇷🇺 #277'
-  - 't.me/freekesha21 - 20 🇷🇺 #278'
-  - 't.me/freekesha21 - 40 🇷🇺 #279'
-  - 't.me/freekesha21 - 45 🇷🇺 #280'
+  - 't.me/freekesha21 - 1 🇷🇺 #269'
+  - 't.me/freekesha21 - 6 🇷🇺 #270'
+  - 't.me/freekesha21 - 7 🇷🇺 #271'
+  - 't.me/freekesha21 - 9 🇷🇺 #272'
+  - 't.me/freekesha21 - 11 🇷🇺 #273'
+  - 't.me/freekesha21 - 12 🇷🇺 #274'
+  - 't.me/freekesha21 - 20 🇷🇺 #275'
+  - 't.me/freekesha21 - 40 🇷🇺 #276'
+  - 't.me/freekesha21 - 45 🇷🇺 #277'
+  - 't.me/freekesha21 - 46 🇷🇺 #278'
+  - 't.me/freekesha21 - 58 🇷🇺 #279'
+  - 't.me/freekesha21 - 62 🇷🇺 #280'
 - name: 🌐 Manual-Select
   type: select
   proxies:
@@ -4292,18 +4285,18 @@ proxy-groups:
   - 'Бесплатный VPN tg:VLESSFORU 🇮🇱 t.me/rjsxrd #266'
   - 'Бесплатный VPN tg:VLESSFORU 🇩🇪 t.me/rjsxrd #267'
   - '🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd #268'
-  - '🇷🇺 Kochedykov Egor Aleksandrovich — #8 #269'
-  - '🇩🇪 Germany — #26 #270'
-  - '🇳🇱 The Netherlands — #49 #271'
-  - 't.me/freekesha21 - 1 🇷🇺 #272'
-  - 't.me/freekesha21 - 6 🇷🇺 #273'
-  - 't.me/freekesha21 - 7 🇷🇺 #274'
-  - 't.me/freekesha21 - 9 🇷🇺 #275'
-  - 't.me/freekesha21 - 11 🇷🇺 #276'
-  - 't.me/freekesha21 - 12 🇷🇺 #277'
-  - 't.me/freekesha21 - 20 🇷🇺 #278'
-  - 't.me/freekesha21 - 40 🇷🇺 #279'
-  - 't.me/freekesha21 - 45 🇷🇺 #280'
+  - 't.me/freekesha21 - 1 🇷🇺 #269'
+  - 't.me/freekesha21 - 6 🇷🇺 #270'
+  - 't.me/freekesha21 - 7 🇷🇺 #271'
+  - 't.me/freekesha21 - 9 🇷🇺 #272'
+  - 't.me/freekesha21 - 11 🇷🇺 #273'
+  - 't.me/freekesha21 - 12 🇷🇺 #274'
+  - 't.me/freekesha21 - 20 🇷🇺 #275'
+  - 't.me/freekesha21 - 40 🇷🇺 #276'
+  - 't.me/freekesha21 - 45 🇷🇺 #277'
+  - 't.me/freekesha21 - 46 🇷🇺 #278'
+  - 't.me/freekesha21 - 58 🇷🇺 #279'
+  - 't.me/freekesha21 - 62 🇷🇺 #280'
 - name: GLOBAL
   type: select
   proxies:
